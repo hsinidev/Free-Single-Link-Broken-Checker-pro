@@ -10,7 +10,7 @@
 <br />
 
 <h1>
-  <a href="https://SingleLink.doodax.com" target="_blank" rel="noopener noreferrer">
+  <a href="https://doodax.com/tools/single-link-broken/index.html" target="_blank" rel="noopener noreferrer">
     🚀 LIVE DEMO
   </a>
 </h1>
