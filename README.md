@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Free Single Link Broken Checker Pro
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Free%20Single%20Link%20Broken%20&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Free Single Link Broken Checker Pro Header Banner" />
+
+  <h1>🚀 Free Single Link Broken Checker Pro</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/Free-Single-Link-Broken-Checker-pro"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Free Single Link Broken Checker Pro** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -32,112 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# 🌌 Single-Link Broken Checker
-
-<div align="center">
-
-
-<br />
-
-<h1>
-  <a href="https://doodax.com/tools/single-link-broken/index.html" target="_blank" rel="noopener noreferrer">
-    🚀 LIVE DEMO
-  </a>
-</h1>
-
-<p align="center">
-  <b>The Ultimate Server-Side SEO Diagnostic Tool</b><br>
-  <i>Diagnose HTTP status codes, detect link rot, and optimize your web presence with military-grade precision.</i>
-</p>
-
-[Report Bug](mailto:hsini.web@gmail.com) • [Request Feature](mailto:hsini.web@gmail.com)
-
-</div>
-
----
-
-## 📖 Project Overview
-
-
-This ensures you see exactly what search engine bots (like Googlebot) see: accurate **200 OK**, **301 Redirect**, **404 Not Found**, and **500 Server Error** status codes.
-
-Wrapped in a visually stunning, immersive cosmic interface, it transforms mundane maintenance tasks into an engaging user experience.
-
-### 🌟 Key Features
-
-*   **Server-Side Accuracy:** Bypasses browser limitations to fetch real headers.
-*   **Instant Diagnostics:** Real-time response time calculation (TTFB).
-*   **Immersive UI:** Custom-engineered animated galaxy background with nebulas and stardust.
-*   **Mobile-First Design:** Fully responsive layout optimized for all devices.
-*   **SEO Knowledge Hub:** Includes a comprehensive, schema-optimized SEO guide.
-*   **Privacy-Centric:** No data retention or tracking of checked URLs.
-
----
-
-## 📂 Project Structure
-
-```bash
-single-link-checker/
-├── public/
-│   ├── favicon.svg          # Optimized SVG Brand Icon
-│   ├── robots.txt           # Search Engine Directives
-│   └── sitemap.xml          # XML Sitemap
-├── components/
-│   ├── Layout.tsx           # Core Layout & Galaxy Animation System
-│   ├── LinkCheckerTool.tsx  # Diagnostic Logic & UI
-│   ├── Modal.tsx            # Accessible Modal Overlay System
-│   └── SeoArticle.tsx       # SEO Content Engine & Schema Generator
-├── services/
-│   └── linkCheckerService.ts # Server-Side Simulation Logic
-├── types.ts                 # TypeScript Definitions
-├── App.tsx                  # Root Component
-├── index.html               # Entry Point with JSON-LD
-└── README.md                # Documentation
-```
-
----
-
-## 🚀 Getting Started
-
-To run this project locally:
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/hsinidev/single-link-broken-checker.git
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    cd single-link-broken-checker
-    npm install
-    ```
-
-3.  **Start development server:**
-    ```bash
-    npm start
-    ```
-
----
-
-## 🤝 Contact & Attribution
-
-This project is proudly powered by **HSINI MOHAMED**.
-
--   **Email:** [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
--   **Website:** [doodax.com](http://doodax.com)
--   **GitHub:** [github.com/hsinidev](https://github.com/hsinidev)
-
-> "Code is poetry written for machines to perform."
-
----
-
-<div align="center">
-  <sub>© 2024 Single-Link Broken Checker. All Rights Reserved.</sub>
-</div>
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
